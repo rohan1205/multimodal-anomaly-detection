@@ -1,0 +1,24 @@
+# Data
+data/audio/raw/
+data/video/raw/
+data/**/raw/
+data/**/*.tar.gz
+data/**/*.zip
+
+# Processed heavy files (optional)
+data/audio/processed/mfcc/*.npy
+data/video/frames/
+data/video/optical_flow/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
